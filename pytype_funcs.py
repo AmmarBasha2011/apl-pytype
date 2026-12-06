@@ -1486,7 +1486,6 @@ PYTYPE_FUNCS = {
     "بيتيب_تولس_كسريف_ينديكسير_ينف_لوكوب": "pytype.tools.xref.indexer.Env.lookup",
     "بيتيب_تولس_كسريف_ينديكسير_ينف_هل_سيلف_اتر": "pytype.tools.xref.indexer.Env.is_self_attr",
     "بيتيب_تولس_ميرج_بي_تيست_بيانات_أي_ف": "pytype.tools.merge_pyi.test_data.any.f",
-    "بيتيب_تولس_ميرج_بي_تيست_بيانات_اسينك_ف": "pytype.tools.merge_pyi.test_data.async.f",
     "بيتيب_تولس_ميرج_بي_تيست_بيانات_بارتيال_ف_1": "pytype.tools.merge_pyi.test_data.partial.f1",
     "بيتيب_تولس_ميرج_بي_تيست_بيانات_بارتيال_ف_2": "pytype.tools.merge_pyi.test_data.partial.f2",
     "بيتيب_تولس_ميرج_بي_تيست_بيانات_بارتيال_ف_3": "pytype.tools.merge_pyi.test_data.partial.f3",

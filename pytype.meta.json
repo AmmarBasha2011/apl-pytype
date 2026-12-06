@@ -1,0 +1,15 @@
+{
+ "lib": "pytype",
+ "published_words": 3552,
+ "published_funcs": 3469,
+ "published_consts": 83,
+ "dropped_syntax": 1,
+ "dropped_paths": [
+  "pytype.tools.merge_pyi.test_data.async.f"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 3551,
+ "after_funcs": 3468,
+ "after_consts": 83,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}

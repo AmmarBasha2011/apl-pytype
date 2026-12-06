@@ -24,7 +24,7 @@ pip install pytype
 
 ## الكلمات اللي بتضيفها
 
-**3552 عنصراً عربياً** (الدوال: 3469، الثوابت: 83).
+**3551 عنصراً عربياً** (الدوال: 3468، الثوابت: 83).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1505,7 +1505,6 @@ pip install pytype
 | `بيتيب_تولس_كسريف_ينديكسير_ينف_لوكوب` | `pytype.tools.xref.indexer.Env.lookup` | دالة |
 | `بيتيب_تولس_كسريف_ينديكسير_ينف_هل_سيلف_اتر` | `pytype.tools.xref.indexer.Env.is_self_attr` | دالة |
 | `بيتيب_تولس_ميرج_بي_تيست_بيانات_أي_ف` | `pytype.tools.merge_pyi.test_data.any.f` | دالة |
-| `بيتيب_تولس_ميرج_بي_تيست_بيانات_اسينك_ف` | `pytype.tools.merge_pyi.test_data.async.f` | دالة |
 | `بيتيب_تولس_ميرج_بي_تيست_بيانات_بارتيال_ف_1` | `pytype.tools.merge_pyi.test_data.partial.f1` | دالة |
 | `بيتيب_تولس_ميرج_بي_تيست_بيانات_بارتيال_ف_2` | `pytype.tools.merge_pyi.test_data.partial.f2` | دالة |
 | `بيتيب_تولس_ميرج_بي_تيست_بيانات_بارتيال_ف_3` | `pytype.tools.merge_pyi.test_data.partial.f3` | دالة |

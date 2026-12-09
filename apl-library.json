@@ -1,20 +1,20 @@
 {
-  "name": "pytype",
-  "package": "pytype",
-  "version": "1.0.0",
-  "title": "مكتبة pytype — مكتبة pytype للغة APL للغة APL",
-  "description": "مكتبة pytype للغة APL. كلمات عربية للغة APL تلف حزمة pytype.",
-  "entry": "pytype_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytype"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytype"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytype"
+ "name": "pytype",
+ "package": "pytype",
+ "version": "1.0.0",
+ "title": "مكتبة pytype للغة APL",
+ "description": "مكتبة pytype للغة APL. كلمات عربية للغة APL تلف حزمة pytype.",
+ "entry": "pytype_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytype"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytype"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytype"
 }
